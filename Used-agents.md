@@ -98,3 +98,7 @@ The workflow is clear:
 2. uses the /code-review skill
 3. after a review report your findings to the parent agent and stop
 ```
+
+## Issues
+- The PO often starts reviews itself; we need a specific agent to do the acceptance check.
+- Its unclear which model serves best for tool calling and routing.
